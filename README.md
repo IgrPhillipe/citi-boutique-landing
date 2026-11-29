@@ -1,4 +1,4 @@
-# CITi's Boutique
+# CITi Boutique Landing
 
 One-page landing site for a fictional jewelry boutique, built with HTML and CSS only. It has a hero section, a product showcase and a contact footer.
 
@@ -19,8 +19,8 @@ One-page landing site for a fictional jewelry boutique, built with HTML and CSS 
 
 ### Installation
 ```bash
-git clone git@github.com:IgrPhillipe/pta-citisboutique.git
-cd pta-citisboutique
+git clone git@github.com:IgrPhillipe/citi-boutique-landing.git
+cd citi-boutique-landing
 ```
 
 ### Running
@@ -33,4 +33,4 @@ styles/   one stylesheet per section (home, menu, products, contact)
 ```
 
 ## Context
-Built in November 2020 for the HTML and CSS challenge of the CITi selection process. Live on [GitHub Pages](https://igrphillipe.github.io/pta-citisboutique/). The hero background is loaded from an external Notion URL that no longer resolves, so it no longer shows. No longer maintained.
+Built in November 2020 for the HTML and CSS challenge of the CITi selection process. Live on [GitHub Pages](https://igrphillipe.github.io/citi-boutique-landing/). The hero background is loaded from an external Notion URL that no longer resolves, so it no longer shows. No longer maintained.
