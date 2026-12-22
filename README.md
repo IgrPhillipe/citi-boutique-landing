@@ -1,36 +1,26 @@
 # CITi Boutique Landing
 
-One-page landing site for a fictional jewelry boutique, built with HTML and CSS only. It has a hero section, a product showcase and a contact footer.
+Jewelry boutique landing page with a responsive layout and CSS-only menu.
+
+[Demo](https://igrphillipe.github.io/citi-boutique-landing/)
 
 ## Features
-- Full-screen hero section with logo and tagline
-- Hamburger menu built with CSS only (checkbox toggle) on small screens, inline menu from 1024px
-- Product cards with image, name and a buy button
-- Contact section with phone, email and Instagram
-- Mobile-first responsive layout
 
-## Tech Stack
-- **Frontend:** HTML, CSS, Google Fonts (Playfair Display)
+- Full-screen hero section
+- Hamburger menu on small screens
+- Product cards with a buy button
+- Contact section
 
-## Getting Started
+## Stack
 
-### Prerequisites
-- A modern web browser
+- **Frontend:** HTML, CSS
 
-### Installation
-```bash
-git clone git@github.com:IgrPhillipe/citi-boutique-landing.git
-cd citi-boutique-landing
-```
+## Setup
 
-### Running
-Open `index.html` in a browser.
+Open `index.html`.
 
-## Project Structure
-```text
-images/   logos, product photos and icons
-styles/   one stylesheet per section (home, menu, products, contact)
-```
+## Status
 
-## Context
-Built in November 2020 for the HTML and CSS challenge of the CITi selection process. Live on [GitHub Pages](https://igrphillipe.github.io/citi-boutique-landing/). The hero background is loaded from an external Notion URL that no longer resolves, so it no longer shows. No longer maintained.
+Unmaintained. Built in 2020.
+
+Known issue: the hero background image no longer loads.
